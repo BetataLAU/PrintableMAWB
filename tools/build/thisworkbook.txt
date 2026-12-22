@@ -1,0 +1,10 @@
+Private Sub Workbook_Open()
+    On Error Resume Next
+    Application.OnTime Now + TimeSerial(0, 0, 3), "'" & Me.Name & "'!MAWBInstallToolbar"
+End Sub
+
+Private Sub Workbook_BeforeClose(Cancel As Boolean)
+    On Error Resume Next
+    Application.OnKey "+^m"
+    Application.CommandBars("MAWB").Delete
+End Sub

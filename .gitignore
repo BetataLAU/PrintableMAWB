@@ -1,0 +1,17 @@
+# macOS / Office temp files
+.DS_Store
+~$*
+Thumbs.db
+*.log
+
+# Customer / operational data and generated MAWB outputs (keep out of public repo)
+HC HIN LISTING.xlsx
+*航班计划表*.xlsx
+MAWB xls files/
+Outcome Sample/
+tools/test-output/
+
+# App runtime data and scratch files
+app/data/
+app/reports/
+app/.tmp-*

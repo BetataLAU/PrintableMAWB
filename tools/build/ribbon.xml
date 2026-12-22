@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<customUI xmlns="http://schemas.microsoft.com/office/2006/01/customui" onLoad="MAWBOnRibbonLoad">
+  <ribbon>
+    <tabs>
+      <tab id="TabMAWB" label="MAWB" insertAfterMso="TabDeveloper">
+        <group id="GrpMAWBGen" label="MAWB 產生器">
+          <button id="BtnMAWBGen" label="生成 MAWB + PDF" size="large" imageMso="FilePrint"
+                  onAction="CainiaoGeneratePrintableMAWB"
+                  screentip="Generate MAWB + PDF from the selected flight-plan row"/>
+          <button id="BtnMAWBOpen" label="開啟輸出資料夾" size="large" imageMso="FolderOpen"
+                  onAction="MAWBOpenOutputFolder"
+                  screentip="Open the MAWB xls files folder"/>
+        </group>
+        <group id="GrpMAWBHelp" label="說明">
+          <button id="BtnMAWBHelp" label="使用方式" size="large" imageMso="Help"
+                  onAction="MAWBShowHelp"
+                  screentip="How to use"/>
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>
